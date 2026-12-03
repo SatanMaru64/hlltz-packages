@@ -1,0 +1,31 @@
+{
+    "packages": {
+        "hlltz-updates": {
+            "type": "plugin",
+            "name": "hlltz Updates",
+            "versions": [
+                {
+                    "version": "1.0.0",
+                    "file": "hlltz-updates-1.0.0.zip",
+                    "sha256": "e527ac6fffdc18da121a1e1db6a79dffc040acc151b1bf8546a4f737318776f6",
+                    "requires_php": "8.2",
+                    "notes": "First version."
+                }
+            ]
+        },
+        "hlltz-tools": {
+            "type": "plugin",
+            "name": "hlltz Tools",
+            "versions": [
+                {
+                    "version": "1.0.0",
+                    "file": "hlltz-tools-1.0.0.zip",
+                    "sha256": "9562a0f6138c2836b9255b18e272c1be1798ba49bd69c9b34d44dc2f2ffdbfef",
+                    "requires_php": "8.2",
+                    "notes": "HLLTZ/GLITCH: photo effects in the browser"
+                }
+            ]
+        }
+    },
+    "changes": []
+}
