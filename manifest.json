@@ -18,6 +18,13 @@
             "name": "hlltz Tools",
             "versions": [
                 {
+                    "version": "1.0.1",
+                    "file": "hlltz-tools-1.0.1.zip",
+                    "sha256": "c526c441c015934568eb9641954a9a1b4cbd2cb311dadbb71bb1281de560f306",
+                    "requires_php": "8.2",
+                    "notes": "GLITCH: text fields fixed. Own text in TYPEWRITER works; typing turns on the setting that shows it; long words stay inside; Ctrl S while typing; short hex colors."
+                },
+                {
                     "version": "1.0.0",
                     "file": "hlltz-tools-1.0.0.zip",
                     "sha256": "9562a0f6138c2836b9255b18e272c1be1798ba49bd69c9b34d44dc2f2ffdbfef",
