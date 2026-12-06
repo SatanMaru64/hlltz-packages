@@ -18,6 +18,13 @@
             "name": "hlltz Tools",
             "versions": [
                 {
+                    "version": "1.1.0",
+                    "file": "hlltz-tools-1.1.0.zip",
+                    "sha256": "fe4484667a3c3629532dcf58fa4ebfe8753cf581466b3c4713e697e0f9b81c59",
+                    "requires_php": "8.2",
+                    "notes": "GLITCH 1.1.0: Dither group (8 effects, 26 palettes, palette window), animated settings and timeline, SVG download, MP4/MOV/WebM in and MP4 out, sound button, Analyse group (EDGE NETWORK, HEIGHT MAP, SCAN, CONTOURS, DETAIL GRID, DATA WINDOWS, SCAN REVEAL), ASCII DECODE, DEDSEC preset, cleaner ASCII letters."
+                },
+                {
                     "version": "1.0.1",
                     "file": "hlltz-tools-1.0.1.zip",
                     "sha256": "c526c441c015934568eb9641954a9a1b4cbd2cb311dadbb71bb1281de560f306",
