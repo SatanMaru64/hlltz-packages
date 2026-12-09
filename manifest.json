@@ -39,6 +39,19 @@
                     "notes": "HLLTZ/GLITCH: photo effects in the browser"
                 }
             ]
+        },
+        "hlltz": {
+            "type": "theme",
+            "name": "hlltz",
+            "versions": [
+                {
+                    "version": "1.0.1",
+                    "file": "hlltz-1.0.1.zip",
+                    "sha256": "9ba3a1412ccc81bcfa0d517966e60c6edcc3588017eed79da46103022317d261",
+                    "requires_php": "8.2",
+                    "notes": "Prices on the Individuals page (photo, video, TFP, trade) in English and German. Apply the site change 'Individuals page: prices' after updating."
+                }
+            ]
         }
     },
     "changes": []
