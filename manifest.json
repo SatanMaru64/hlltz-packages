@@ -18,6 +18,13 @@
             "name": "hlltz Tools",
             "versions": [
                 {
+                    "version": "1.2.0",
+                    "file": "hlltz-tools-1.2.0.zip",
+                    "sha256": "bf603f9c35fc03d2e9de0bb7340f6e4203b5fc5cbda925b260303e596cfa4e73",
+                    "requires_php": "8.2",
+                    "notes": "New tool HLLTZ/MC-RES: Minecraft Java resource pack maker (pixel editor 8-256, image import with scaling methods, packs and drafts, 3D block preview, LabPBR maps, sounds with microphone recording and Ogg Vorbis export). Text, FAQ and share images under the tools for search engines. Site changes: tools-002 (MC-RES page), tools-seo-001 (tool titles, share images, Tools in the footers), legal-002 (cookie policy: MC-RES settings, sounds, microphone)."
+                },
+                {
                     "version": "1.1.0",
                     "file": "hlltz-tools-1.1.0.zip",
                     "sha256": "fe4484667a3c3629532dcf58fa4ebfe8753cf581466b3c4713e697e0f9b81c59",
