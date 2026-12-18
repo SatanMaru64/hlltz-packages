@@ -18,6 +18,13 @@
             "name": "hlltz Tools",
             "versions": [
                 {
+                    "version": "1.2.1",
+                    "file": "hlltz-tools-1.2.1.zip",
+                    "sha256": "ba835f283241feb878cb839c72149f556e793d4cf7859954688e9eabe181ce14",
+                    "requires_php": "8.2",
+                    "notes": "Tools from other plugins: new filter hlltz_tools_dirs lets plugins such as hlltz-ops add their own tool folders (needed by HLLTZ/OPS)."
+                },
+                {
                     "version": "1.2.0",
                     "file": "hlltz-tools-1.2.0.zip",
                     "sha256": "bf603f9c35fc03d2e9de0bb7340f6e4203b5fc5cbda925b260303e596cfa4e73",
@@ -57,6 +64,19 @@
                     "sha256": "9ba3a1412ccc81bcfa0d517966e60c6edcc3588017eed79da46103022317d261",
                     "requires_php": "8.2",
                     "notes": "Prices on the Individuals page (photo, video, TFP, trade) in English and German. Apply the site change 'Individuals page: prices' after updating."
+                }
+            ]
+        },
+        "hlltz-ops": {
+            "type": "plugin",
+            "name": "hlltz OPS",
+            "versions": [
+                {
+                    "version": "0.1.0",
+                    "file": "hlltz-ops-0.1.0.zip",
+                    "sha256": "686709089a3a7ff0f45aa392f66523dec1f65f1611f9b628b1ed8534bcba7c16",
+                    "requires_php": "8.2",
+                    "notes": "New tool HLLTZ/OPS: field tool for airsoft, cons and camping. Lobbies with teams and ranks, live GPS map (OpenFreeMap, offline areas, terrain), marks, drawings, measure, notes, chat, quick calls, pings, orders, game clock with phases, timers, roll call, zones and objectives, QR join, 30-day replay, wp-admin control. Needs hlltz-tools 1.2.1. Site changes: ops-001 (page), ops-002 (share image), legal-005 (cookie and privacy policy for OPS)."
                 }
             ]
         }
