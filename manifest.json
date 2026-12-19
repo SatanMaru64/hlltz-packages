@@ -79,6 +79,19 @@
                     "notes": "New tool HLLTZ/OPS: field tool for airsoft, cons and camping. Lobbies with teams and ranks, live GPS map (OpenFreeMap, offline areas, terrain), marks, drawings, measure, notes, chat, quick calls, pings, orders, game clock with phases, timers, roll call, zones and objectives, QR join, 30-day replay, wp-admin control. Needs hlltz-tools 1.2.1. Site changes: ops-001 (page), ops-002 (share image), legal-005 (cookie and privacy policy for OPS)."
                 }
             ]
+        },
+        "hlltz-cosss": {
+            "type": "plugin",
+            "name": "hlltz COSSS",
+            "versions": [
+                {
+                    "version": "0.1.0",
+                    "file": "hlltz-cosss-0.1.0.zip",
+                    "sha256": "0eee3b201de3060ebcf796358dd122ad82b3df70c8d9a4470eb6cfda9a1af730",
+                    "requires_php": "8.2",
+                    "notes": "First release: COSSS cosplay show screens (hacker tablet, hacked phone, SCP terminals, strike tablet, hacking group, heist laptop, gadgets, encrypted call, admin pouch), lobbies and director mode, rosters in wp-admin. Site changes cosss-001, legal-003, legal-004."
+                }
+            ]
         }
     },
     "changes": []
